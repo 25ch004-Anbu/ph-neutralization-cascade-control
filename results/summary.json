@@ -1,0 +1,7 @@
+{
+  "project_id": "I-05",
+  "data_origin": "deterministic_control_simulation",
+  "IAE_FB": 208.60930676458565,
+  "IAE_FF": 0.0,
+  "IAE_Stiction": 208.2640315204539
+}
